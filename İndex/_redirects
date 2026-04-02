@@ -1,0 +1,18 @@
+# Nexqual — Cloudflare Pages Redirects
+# Bu dosyayı projenin ROOT'una koy (index.html ile aynı klasör)
+
+# Bilinen sayfalar — hash routing
+/signal     /index.html#signal    200
+/forum      /index.html#forum     200
+/markets    /index.html#markets   200
+/news       /index.html#news      200
+/watchlist  /index.html#watchlist 200
+/portfolio  /index.html#portfolio 200
+/messages   /index.html#messages  200
+/leaderboard /index.html#leaderboard 200
+/trading    /index.html#trading   200
+/alpha      /index.html#alpha     200
+
+# Kullanıcı profilleri — /username formatı
+# Statik dosyalar hariç her şeyi index.html'e yönlendir
+/*          /index.html           200
